@@ -14,7 +14,7 @@ window.SURVEY_CONFIG = {
   /* 1. CONNECTION ---------------------------------------------------- */
 
   // Paste your Apps Script web app address here. It ends in /exec
-  scriptUrl: "",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbwR4Pgmv-h4YkTkd6O1ry02pjp-XwwqmCAMpKXcQfMVrnJZzA9mK9IkneR9fAbdvGY/exec",
 
   // Google and Microsoft addresses that are always accepted.
   emailDomains: [
