@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hydration habits in sports</title>
+  <meta name="description" content="A 4-minute survey for a student business research project.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#17191B">
+
+  <!-- Link previews. The web address below must match where the site is published. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hydration habits in sports | Student research">
+  <meta property="og:description" content="A 4-minute survey for a student business research project.">
+  <meta property="og:image" content="https://steinsteer.github.io/hydration-habits/assets/badge.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/badge.png">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Loaded in the background, so a school network that blocks Google Fonts can't hold up the page. -->
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Saira:ital,wdth,wght@0,100,500..800;1,100..125,700..900&display=swap">
+</head>
+<body>
+  <div class="water" id="water" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+      <path class="water-body" d="M0 20 C150 0 300 0 450 18 S750 40 900 22 S1110 4 1200 16 V41 H0Z"/>
+      <path class="water-line" d="M0 20 C150 0 300 0 450 18 S750 40 900 22 S1110 4 1200 16"/>
+    </svg>
+  </div>
+
+  <header class="top" id="top" hidden></header>
+  <main id="screen"></main>
+  <footer class="foot" id="foot" hidden></footer>
+
+  <noscript><p class="plain">This survey needs JavaScript. Please turn it on in your browser and reload the page.</p></noscript>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
